@@ -1,0 +1,10 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Generated data and runtime log files
+*.csv
+*.dat
+*.log
